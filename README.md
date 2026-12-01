@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="banner.svg" alt="Edmilson Queiroz — Monitoramento · Automação · Blue Team" width="100%">
+  <img src="banner.svg" alt="Edmilson Queiroz — NOC · Infraestrutura · Suporte N2/N3" width="100%">
+  <img src="assets/status.svg" alt="Status: online" width="100%">
 </p>
 
-### `>_` SOBRE
+<img src="assets/h-sobre.svg" alt="Sobre" width="100%">
 
-Analista de Redes e Monitoramento (NOC) em operadora de telecom, com mais de 4 anos em suporte e infraestrutura.
+Analista de Redes e Monitoramento (NOC) em operadora de telecom, com mais de 4 anos em suporte técnico e infraestrutura,
+incluindo atuação **sênior em atendimento N2/N3** e liderança técnica de equipe em escalonamentos e prioridades.
 No dia a dia trabalho com monitoramento (The Dude, SmartOLT), troubleshooting de rede (MikroTik, OLT/ONU, BGP/OSPF) e VoIP.
 Estou em transição para **Segurança da Informação**, com foco em **SOC / Blue Team** — os projetos daqui são onde coloco isso em prática.
 
-### `>_` STACK
+<img src="assets/h-stack.svg" alt="Stack" width="100%">
 
 **Redes**<br>
 <img src="https://img.shields.io/badge/MikroTik-07090a?style=for-the-badge&logo=mikrotik&logoColor=a3e635" alt="MikroTik">
@@ -31,13 +33,13 @@ Estou em transição para **Segurança da Informação**, com foco em **SOC / Bl
 <img src="https://img.shields.io/badge/Docker-07090a?style=for-the-badge&logo=docker&logoColor=a3e635" alt="Docker">
 <img src="https://img.shields.io/badge/FastAPI-07090a?style=for-the-badge&logo=fastapi&logoColor=a3e635" alt="FastAPI">
 
-### `>_` EM ESTUDO — RUMO AO BLUE TEAM
+<img src="assets/h-estudo.svg" alt="Em estudo · rumo ao Blue Team" width="100%">
 
 - Monitoramento de segurança, análise de logs e resposta a incidentes
 - Análise de tráfego de rede com Wireshark
 - Hardening de redes e equipamentos MikroTik
 
-### `>_` CERTIFICAÇÕES
+<img src="assets/h-certificacoes.svg" alt="Certificações" width="100%">
 
 | Certificação | Emissor | Data |
 |---|---|---|
@@ -46,18 +48,18 @@ Estou em transição para **Segurança da Informação**, com foco em **SOC / Bl
 | Junior Cybersecurity Analyst Career Path | Cisco Networking Academy | nov/2026 |
 | CCNA Routing & Switching (4 módulos) | Cisco Networking Academy | — |
 
-### `>_` FORMAÇÃO
+<img src="assets/h-formacao.svg" alt="Formação" width="100%">
 
 - Tecnólogo em Redes de Computadores — Universidade Estácio de Sá
 - Técnico Administrador de Redes (preparatório CCNA) — SENAC RJ
 
-### `>_` PROJETOS EM DESTAQUE
+<img src="assets/h-projetos.svg" alt="Projetos" width="100%">
 
 | Projeto | Descrição |
 |---|---|
 | [cisco1905-homelab-security](https://github.com/Edmilson-QRZ/cisco1905-homelab-security) | Cisco ISR 1905 como gateway seguro e monitorado: ACL reflexiva, segmentação, hardening, NetFlow, SNMPv3, EEM e backup automatizado |
 | **NetGuard** *(privado)* | Plataforma de monitoramento de redes e SIEM/NOC: FastAPI, PostgreSQL, InfluxDB, Redis e Grafana em Docker |
 
-### `>_` CONTATO
+<img src="assets/h-contato.svg" alt="Contato" width="100%">
 
 <a href="https://www.linkedin.com/in/edmilson-queiroz"><img src="https://img.shields.io/badge/LinkedIn-07090a?style=for-the-badge&logo=linkedin&logoColor=ff2a6d" alt="LinkedIn"></a>

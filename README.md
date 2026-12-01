@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="banner.svg" alt="Edmilson Queiroz — NOC · Infraestrutura · Suporte N2/N3" width="100%">
+  <img src="banner.svg" alt="Edmilson Queiroz — Redes e Infraestrutura · Suporte N2/N3" width="100%">
   <img src="assets/status.svg" alt="Status: online" width="100%">
 </p>
 
 <img src="assets/h-sobre.svg" alt="Sobre" width="100%">
 
-Analista de Redes e Monitoramento (NOC) em operadora de telecom, com mais de 4 anos em suporte técnico e infraestrutura,
+Analista de Redes e Infraestrutura com mais de 4 anos em suporte técnico e infraestrutura,
 incluindo atuação **sênior em atendimento N2/N3** e liderança técnica de equipe em escalonamentos e prioridades.
-No dia a dia trabalho com monitoramento (The Dude, SmartOLT), troubleshooting de rede (MikroTik, OLT/ONU, BGP/OSPF) e VoIP.
+Experiência com roteamento BGP/OSPF, VLANs, redes FTTH/GPON (OLT/ONU), MikroTik e VoIP,
+além de monitoramento e troubleshooting de incidentes de rede em ambiente de operadora de telecom.
 Estou em transição para **Segurança da Informação**, com foco em **SOC / Blue Team** — os projetos daqui são onde coloco isso em prática.
 
 <img src="assets/h-stack.svg" alt="Stack" width="100%">
@@ -17,6 +18,11 @@ Estou em transição para **Segurança da Informação**, com foco em **SOC / Bl
 <img src="https://img.shields.io/badge/Cisco_IOS-07090a?style=for-the-badge&logo=cisco&logoColor=a3e635" alt="Cisco IOS">
 <img src="https://img.shields.io/badge/Ubiquiti-07090a?style=for-the-badge&logo=ubiquiti&logoColor=a3e635" alt="Ubiquiti">
 <img src="https://img.shields.io/badge/Linux-07090a?style=for-the-badge&logo=linux&logoColor=a3e635" alt="Linux">
+<img src="https://img.shields.io/badge/BGP-07090a?style=for-the-badge" alt="BGP">
+<img src="https://img.shields.io/badge/OSPF-07090a?style=for-the-badge" alt="OSPF">
+<img src="https://img.shields.io/badge/VLAN-07090a?style=for-the-badge" alt="VLAN">
+<img src="https://img.shields.io/badge/FTTH%2FGPON-07090a?style=for-the-badge" alt="FTTH/GPON">
+<img src="https://img.shields.io/badge/VoIP%2FSIP-07090a?style=for-the-badge" alt="VoIP/SIP">
 
 **Monitoramento**<br>
 <img src="https://img.shields.io/badge/The_Dude-07090a?style=for-the-badge&logo=mikrotik&logoColor=05d9e8" alt="The Dude">
